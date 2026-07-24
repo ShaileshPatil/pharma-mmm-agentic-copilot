@@ -16,12 +16,11 @@ from.
 
 ## Why this project
 
-Built specifically in response to a Bristol Myers Squibb *Sr. Manager,
-Commercial AI and Advanced Analytics* job description, which asked for
-hands-on experience with: Bayesian Marketing Mix Modeling (informed
-priors, MAP estimates, parallel MCMC chains), RAG pipelines over brand
-knowledge bases, multi-agent orchestration progressing from descriptive
-through causal and root-cause analysis to predictive recommendations, and
+Built for pharma commercial-analytics roles that ask for hands-on
+experience with: Bayesian Marketing Mix Modeling (informed priors, MAP
+estimates, parallel MCMC chains), RAG pipelines over brand knowledge
+bases, multi-agent orchestration progressing from descriptive through
+causal and root-cause analysis to predictive recommendations, and
 responsible-AI governance (explainability, auditability, human-in-the-loop).
 Rather than describe familiarity with these concepts, this repo
 implements all of them, on synthetic data, with a full test suite proving
