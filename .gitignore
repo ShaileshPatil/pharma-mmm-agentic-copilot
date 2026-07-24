@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+data/pharma_weekly_data.json
+data/true_params.json
+.env
