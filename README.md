@@ -16,18 +16,16 @@ from.
 
 ## Why this project
 
-Built specifically in response to a Bristol Myers Squibb *Sr. Manager,
-Commercial AI and Advanced Analytics* job description, which asked for
-hands-on experience with: Bayesian Marketing Mix Modeling (informed
-priors, MAP estimates, parallel MCMC chains), RAG pipelines over brand
-knowledge bases, multi-agent orchestration progressing from descriptive
-through causal and root-cause analysis to predictive recommendations, and
-responsible-AI governance (explainability, auditability, human-in-the-loop).
-Rather than describe familiarity with these concepts, this repo
-implements all of them, on synthetic data, with a full test suite proving
-each piece actually works -- including recovering known ground-truth
-parameters from data, which is the strongest evidence a Bayesian model
-implementation is actually correct.
+Built to test Bayesian Marketing Mix Modeling (informed priors, MAP
+estimates, parallel MCMC chains) end-to-end alongside RAG pipelines over
+brand knowledge bases, multi-agent orchestration progressing from
+descriptive through causal and root-cause analysis to predictive
+recommendations, and responsible-AI governance (explainability,
+auditability, human-in-the-loop). Rather than describe familiarity with
+these concepts, this repo implements all of them, on synthetic data, with
+a full test suite proving each piece actually works -- including
+recovering known ground-truth parameters from data, which is the
+strongest evidence a Bayesian model implementation is actually correct.
 
 ## Architecture
 
